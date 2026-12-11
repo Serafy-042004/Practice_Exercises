@@ -1,0 +1,15 @@
+1. In Task 1.1 you classified FactTargets as a data table, even though it has only 17 rows. What makes
+a table a data table rather than a lookup table?
+a look up tables tracks to something, a table is called
+2. Explain in your own words, using the word granularity, why relating Targets directly to Sales in
+Task 3.3 was a problem and how the shared lookups solved it.
+It was one way, you could look at targets from sales but targets could not look into sales.
+3. In Task 3.5 Product Count stayed at 15 with Single direction. Why? Give one reason not to set
+every relationship to Both.
+IF its many to one then if it goes both ways, it scatters what we look up when going one way.
+4. In Task 2.3 you replaced null Employee IDs with E00. What would the employee visual in Task 5.2
+have shown if you hadn’t, and why is a labelled unknown better than a blank?
+It would record a null employee id. It would separate and confuse what is being recorded.
+5. Line Total is a calculated column but Revenue vs Target % is a measure. Why couldn’t the
+percentage be a calculated column? Use the ideas from Student Guide 4.B.4–4.B.5.
+a measure is a single value, line total need to be calculated as a sum by multiplying column by column.

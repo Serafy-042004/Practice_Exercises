@@ -1,0 +1,15 @@
+1. Dana asked you to clean the data in Power Query instead of fixing the Excel file by hand. Explain why,
+using the words Applied Steps and Refresh.
+In power query steps are recorded as applied steps and when you refresh all your steps to clean are recorded.
+2. In Task 3.3 you replaced comp with 0. What would have happened to items sold and revenue if you had
+removed those rows instead? Which is more honest, and why?
+It would count as if no sale had occurred which may look like product goes unaccounted for, this a sort of fraud.
+3. In Task 4.2 the OrderID card first showed millions. Why? Why is Count (Distinct) right for orders, when
+Count is not?
+Count distinct refers to unique individuals who purchase from your business. count refers to the amount of total orders.
+4. Why did the months sort Apr, Feb, Jan... in Task 4.3? What does Sort by column do, and why did you
+need the MonthNo column from Task 3.5?
+Sort only does by alphabet, if we want to sort by month order we need to sort month names by month number.
+5. When you clicked Hot Coffee in Task 4.4, the revenue card changed even though Category is in the
+Products table and LineTotal is in Sales. Explain how, using the word relationship.
+Clicking hot coffee looks for all sales that are connected to hot coffee, thus it is a type of select that applies to only hot coffee.
