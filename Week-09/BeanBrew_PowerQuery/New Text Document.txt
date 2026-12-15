@@ -1,0 +1,12 @@
+1 Combine January, February and March into one table(power Query)
+2 Make “jt” and “JT” the same person(Power)
+3 Work out the cost of each line: units × cost per unit(Power)
+4Keep a permanent record of who changed which delivery
+and when(other tool)
+5 Refuse to load the file at all if a cost cell contains text(another tool)
+6 A nightly 40-step, branching job over 50 million rows(another tool)
+7 Give the columns readable names(power)
+
+1. Microsoft Excel
+2. Power BI
+3. Power Apps

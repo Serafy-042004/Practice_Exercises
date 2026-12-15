@@ -1,0 +1,27 @@
+let
+    Source = Csv.Document(File.Contents("C:\Users\grave\Documents\Practice_Exercise\Week-10\BeanBrew_M\BeanBrew_M-20261215T184916Z-1-001\BeanBrew_M\Pastry_Waste.csv"),[Delimiter=",", Columns=6, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"date", type date}, {"store_code", type text}, {"item", type text}, {"baked", Int64.Type}, {"sold", Int64.Type}, {"unit_cost", type number}}),
+    #"Added Custom" = Table.AddColumn(#"Changed Type", "wasted", each [baked] - [sold])
+in
+    #"Added Custom"
+These lines hold the changes we made as well as our new column.
+
+
+[
+// primitive values written literally
+Answer = 42, int
+SameAnswer = 40 + 2, int
+StoreName = "Seaport", string
+IsOpen = true, bool
+Nothing = null, null
+Opened = #date(2026, 2, 2), date
+OpensAt = #time(6, 30, 0),date
+FirstOrder = #datetime(2026, 2, 2, 6, 31, 15), date
+Shift = #duration(0, 8, 30, 0),date
+Hex = 0xff, hex
+Science = 1.0e3, scitific
+// the is operator answers "is this value of that type?"
+CodeIsText = "01120" is text, str
+CodeIsNum = "01120" is number str
+]
