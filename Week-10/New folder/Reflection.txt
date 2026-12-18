@@ -1,0 +1,14 @@
+1. What happened to OrderDate when you loaded it, and why does it matter that it is a Date and not text
+or DateTime
+It is so the system can classify and filter out by date as it will default to alphabetically, or sum the numbers
+
+2. Your prediction in Task 2 were you right What does the Northeast vs West result teach you about
+counting orders versus adding up revenue
+I didn't make a prediction as the quantity of sales did not tell me enough information about the total sales in the region.
+3. Why did a donut chart work for categories here Give one situation where you would not use a donut
+chart.
+We wanted to look at the total breakdown of total sales by categories. we would not use a donut chart when we want to compare individual regions
+4. The card showed $96.13K before you changed it. When is a shortened number better for a reader, and
+when is the full number better
+5. If the sales manager could ask one follow-up question after reading your page, what do you think it
+would be, and which visual would you add to answer it

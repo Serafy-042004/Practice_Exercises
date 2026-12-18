@@ -1,0 +1,8 @@
+DATEDIFF(Date1, Date2, Interval), Date and time, a whole number · SWITCH(Expression,
+Value, Result, ..., [Else]), Logical, one value of any type · COUNTBLANK(Column), Statistical, a whole number ·
+RELATEDTABLE(Table), Relationship (also listed with Filter functions), a table
+
+Avg Line Value = ROUND(DIVIDE(SUMX('Order Detail','Order Detail'[Price]*'Order
+Detail'[Quantity]),COUNTROWS('Order Detail')),2)
+the multiplication of order detail quantity and the price has an error unable to identify the quanatity
+
